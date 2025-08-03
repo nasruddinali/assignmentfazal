@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.railse.hiring.workforcemgmt.AssignmentApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-08-03T14:02:29.933Z" hostname="Nasruddins-MacBook-Air.local" time="0.278">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.railse.hiring.workforcemgmt.AssignmentApplicationTests" time="0.278"/>
+  <system-out><![CDATA[19:32:29.491 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.railse.hiring.workforcemgmt.AssignmentApplicationTests]: AssignmentApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:32:29.521 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.railse.hiring.workforcemgmt.Application for test class com.railse.hiring.workforcemgmt.AssignmentApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-03T19:32:29.638+05:30  INFO 59796 --- [assignment] [    Test worker] c.r.h.w.AssignmentApplicationTests       : Starting AssignmentApplicationTests using Java 17.0.14 with PID 59796 (started by nasruddinali in /Users/nasruddinali/Downloads/assignment)
+2025-08-03T19:32:29.638+05:30  INFO 59796 --- [assignment] [    Test worker] c.r.h.w.AssignmentApplicationTests       : No active profile set, falling back to 1 default profile: "default"
+2025-08-03T19:32:29.930+05:30  INFO 59796 --- [assignment] [    Test worker] c.r.h.w.AssignmentApplicationTests       : Started AssignmentApplicationTests in 0.363 seconds (process running for 0.676)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
